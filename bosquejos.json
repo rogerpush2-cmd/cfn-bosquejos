@@ -1,5 +1,84 @@
 [
   {
+    "videoId": "aN0-qKSbGf4",
+    "titulo": "A la mesa del Rey I Pr. Jonás Fernández I CFN COACALCO",
+    "temaGeneral": "A la mesa del Rey: La misericordia que cancela el temor y la vergüenza",
+    "predicador": "Pr. Jonás Fernández",
+    "fecha": "2026-12-09",
+    "fechaFormateada": "9 de diciembre de 2026",
+    "pasajeClave": {
+      "cita": "2 Samuel 9:7",
+      "texto": "Y le dijo David: No tengas temor, porque yo a la verdad haré contigo misericordia por amor de Jonatán tu padre, y te devolveré todas las tierras de Saúl tu padre; y tú comerás siempre a mi mesa."
+    },
+    "intro": "Dios nos recuerda a través de la historia de Mefi-boset que la salvación no se trata de nuestros méritos, sino del pacto inquebrantable de amor y misericordia del Padre. Sin importar nuestro trasfondo, heridas o el lugar de esterilidad del cual venimos, el Rey nos llama por nuestro nombre para sentarnos a Su mesa como verdaderos hijos.",
+    "introduccion": "Dios nos recuerda a través de la historia de Mefi-boset que la salvación no se trata de nuestros méritos, sino del pacto inquebrantable de amor y misericordia del Padre. Sin importar nuestro trasfondo, heridas o el lugar de esterilidad del cual venimos, el Rey nos llama por nuestro nombre para sentarnos a Su mesa como verdaderos hijos.",
+    "secciones": [
+      {
+        "numero": 1,
+        "titulo": "El pacto de misericordia trasciende las generaciones",
+        "apuntes": [
+          "David y Jonatán establecieron un <strong>pacto de misericordia perpetua</strong> que no dependía de las circunstancias ni de las fallas futuras de la casa de Saúl (1 Samuel 20:15-16).",
+          "La verdadera <strong>misericordia bíblica</strong> no consiste simplemente en dar una segunda oportunidad o una ayuda asistencial; es extender la mano a quien no tiene capacidad por sí mismo de levantarse ni pagar de vuelta (2 Samuel 9:1-3).",
+          "Así como David buscó a quién favorecer por amor a Jonatán, el Padre Celestial nos busca y extiende Su gracia <strong>por amor a Cristo</strong>, cumpliendo un pacto eterno que cubre nuestras vidas."
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Rescatados de Lodebar: del lugar de la nada al palacio real",
+        "apuntes": [
+          "Mefi-boset quedó <strong>lisiado de los pies</strong> a los cinco años por una caída trágica que marcó su destino terrenal y lo llevó a refugiarse en Lodebar, que significa 'tierra sin pastos' o 'lugar de nada' (2 Samuel 9:3-4).",
+          "El nombre Mefi-boset significa <strong>'disipador de vergüenza'</strong>, pero vivía cargando el estigma del fracaso de su abuelo Saúl y sintiéndose sin valor, al grado de considerarse 'un perro muerto' ante el rey (2 Samuel 9:8).",
+          "Muchos creyentes viven espiritualmente atrapados en su propio Lodebar: secos emocionalmente, heridos por el pasado y creyendo que su historia familiar define su futuro, olvidando que <strong>el llamado del Rey transforma nuestra identidad</strong>."
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "El perfecto amor echa fuera el temor y borra el pasado",
+        "apuntes": [
+          "Lo primero que David le ordenó a Mefi-boset fue <strong>'no tengas temor'</strong>, porque cuando el amor del Padre se manifiesta, el miedo al castigo, al rechazo y a la soledad es completamente erradicado (1 Juan 4:18).",
+          "El amor de Dios derramado por el Espíritu Santo <strong>no avergüenza</strong> (Romanos 5:5) y tiene el poder de cubrir multitud de pecados (1 Pedro 4:8), borrando nuestras rebeliones para nunca más acordarse de ellas (Isaías 43:25).",
+          "Debemos rechazar la <strong>voz del acusador</strong> que busca recordarnos el pecado del cual ya fuimos perdonados; como hijos de Dios, nuestra responsabilidad es no prestar nuestros oídos ni nuestra boca para ventilar o juzgar el pasado ajeno."
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "La dignidad de sentarse a la mesa como hijos del Rey",
+        "apuntes": [
+          "El favor de Dios sobre Mefi-boset no fue temporal: implicó la <strong>restitución total de sus tierras</strong> y el privilegio permanente de comer a la mesa real todos los días (2 Samuel 9:7-10).",
+          "A la mesa del rey no se sientan extraños ni mendigos, se sientan <strong>los hijos y príncipes</strong>; la mesa cubre la debilidad física de los pies de Mefi-boset y resalta su nueva posición de honra familiar (1 Juan 3:1).",
+          "Frente a los desafíos e incertidumbres del porvenir, nuestra seguridad descansa en saber que ya no somos esclavos del temor ni huérfanos sin respaldo, sino <strong>hijos amados con herencia celestial</strong>."
+        ]
+      }
+    ],
+    "fraseClave": "Ya no soy esclavo del temor ni de la vergüenza: por el pacto de Cristo, hoy me siento como hijo a la mesa del Rey.",
+    "oracionFinal": "Señor Jesús, gracias por buscarme cuando me encontraba en el desierto de mi propia incapacidad y vergüenza. Te pido que derrames la plenitud de Tu amor en mi corazón y en el de mi familia, quitando todo temor, orfandad y condenación. Afirmo mi identidad como hijo Tuyo y recibo con gratitud el lugar que preparaste para mí a Tu mesa. Amén.",
+    "pdfUrl": "https://raw.githubusercontent.com/rogerpush2-cmd/cfn-bosquejos/main/bosquejos/2026-12-09_A_la_mesa_del_Rey.pdf",
+    "htmlUrl": "https://raw.githubusercontent.com/rogerpush2-cmd/cfn-bosquejos/main/bosquejos/2026-12-09_A_la_mesa_del_Rey.html",
+    "bosquejo": [
+      {
+        "punto": "1. El pacto de misericordia trasciende las generaciones",
+        "explicacion": "David y Jonatán establecieron un pacto de misericordia perpetua que no dependía de las circunstancias ni de las fallas futuras de la casa de Saúl (1 Samuel 20:15-16). La verdadera misericordia bíblica no consiste simplemente en dar una segunda oportunidad o una ayuda asistencial; es extender la mano a quien no tiene capacidad por sí mismo de levantarse ni pagar de vuelta (2 Samuel 9:1-3).",
+        "aplicacion": "Así como David buscó a quién favorecer por amor a Jonatán, el Padre Celestial nos busca y extiende Su gracia por amor a Cristo, cumpliendo un pacto eterno que cubre nuestras vidas."
+      },
+      {
+        "punto": "2. Rescatados de Lodebar: del lugar de la nada al palacio real",
+        "explicacion": "Mefi-boset quedó lisiado de los pies a los cinco años por una caída trágica que marcó su destino terrenal y lo llevó a refugiarse en Lodebar, que significa 'tierra sin pastos' o 'lugar de nada' (2 Samuel 9:3-4). El nombre Mefi-boset significa 'disipador de vergüenza', pero vivía cargando el estigma del fracaso de su abuelo Saúl y sintiéndose sin valor, al grado de considerarse 'un perro muerto' ante el rey (2 Samuel 9:8).",
+        "aplicacion": "Muchos creyentes viven espiritualmente atrapados en su propio Lodebar: secos emocionalmente, heridos por el pasado y creyendo que su historia familiar define su futuro, olvidando que el llamado del Rey transforma nuestra identidad."
+      },
+      {
+        "punto": "3. El perfecto amor echa fuera el temor y borra el pasado",
+        "explicacion": "Lo primero que David le ordenó a Mefi-boset fue 'no tengas temor', porque cuando el amor del Padre se manifiesta, el miedo al castigo, al rechazo y a la soledad es completamente erradicado (1 Juan 4:18). El amor de Dios derramado por el Espíritu Santo no avergüenza (Romanos 5:5) y tiene el poder de cubrir multitud de pecados (1 Pedro 4:8), borrando nuestras rebeliones para nunca más acordarse de ellas (Isaías 43:25).",
+        "aplicacion": "Debemos rechazar la voz del acusador que busca recordarnos el pecado del cual ya fuimos perdonados; como hijos de Dios, nuestra responsabilidad es no prestar nuestros oídos ni nuestra boca para ventilar o juzgar el pasado ajeno."
+      },
+      {
+        "punto": "4. La dignidad de sentarse a la mesa como hijos del Rey",
+        "explicacion": "El favor de Dios sobre Mefi-boset no fue temporal: implicó la restitución total de sus tierras y el privilegio permanente de comer a la mesa real todos los días (2 Samuel 9:7-10). A la mesa del rey no se sientan extraños ni mendigos, se sientan los hijos y príncipes; la mesa cubre la debilidad física de los pies de Mefi-boset y resalta su nueva posición de honra familiar (1 Juan 3:1).",
+        "aplicacion": "Frente a los desafíos e incertidumbres del porvenir, nuestra seguridad descansa en saber que ya no somos esclavos del temor ni huérfanos sin respaldo, sino hijos amados con herencia celestial."
+      }
+    ],
+    "conclusion": "La invitación de Dios sigue abierta para cada persona y cada familia: no fuimos llamados a vivir escondidos en la vergüenza de los errores pasados ni en la parálisis del temor. Al recibir la revelación del amor del Padre, dejamos el polvo de Lodebar para ocupar con gozo y humildad nuestro lugar asignado a la mesa del Rey, disfrutando de Su comunión, Su restitución y Su paz inquebrantable."
+  },
+  {
     "videoId": "qiHEdeP463U",
     "titulo": "Panes y Peces I Pr.  Jonás Fernández I CFN COACALCO",
     "temaGeneral": "Panes y Peces: La Multiplicación Comienza con Fe y Entrega",
