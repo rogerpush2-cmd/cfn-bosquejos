@@ -1,5 +1,70 @@
 [
   {
+    "videoId": "_I3LQNhxoBs",
+    "titulo": "El perfecto amor de Dios I Pra. Xenia Duarte I CFN COACALCO",
+    "temaGeneral": "El perfecto amor del Padre",
+    "predicador": "Pra. Xenia Duarte",
+    "fecha": "2026-12-10",
+    "fechaFormateada": "10 de diciembre de 2026",
+    "pasajeClave": {
+      "cita": "Jeremías 31:3",
+      "texto": "Jehová se manifestó a mí hace ya mucho tiempo, diciendo: Con amor eterno te he amado; por tanto, te prolongué mi misericordia."
+    },
+    "intro": "El mensaje nos enseña sobre la profundidad del amor incondicional y perfecto de Dios Padre hacia cada una de sus hijas, recordando que fuimos rescatadas con un valor incalculable, protegidas en todo momento y capacitadas para extender ese mismo amor al prójimo.",
+    "introduccion": "El mensaje nos enseña sobre la profundidad del amor incondicional y perfecto de Dios Padre hacia cada una de sus hijas, recordando que fuimos rescatadas con un valor incalculable, protegidas en todo momento y capacitadas para extender ese mismo amor al prójimo.",
+    "secciones": [
+      {
+        "numero": 1,
+        "titulo": "Dios nos cuida, nos protege y nos da un valor incalculable",
+        "apuntes": [
+          "El Señor promete una <strong>protección constante y continua</strong> sobre sus hijas, regándolas y guardándolas de noche y de día para que nadie las dañe (Isaías 27:2-3).",
+          "A los ojos del Creador somos de <strong>gran estima, valiosas y honorables</strong>; Él estuvo dispuesto a darlo todo por nuestro rescate (Isaías 43:3-4).",
+          "Cuando cometemos errores no debemos alejarnos de Dios, sino <strong>correr hacia su presencia</strong> reconociendo su gracia y misericordia."
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Un amor eterno que se regocija con cánticos",
+        "apuntes": [
+          "El amor de Dios hacia nosotras no es temporal ni condicional; es un <strong>amor eterno que jamás se agota</strong> (Jeremías 31:3).",
+          "El Señor no solo nos ama, sino que se deleita en nosotras y <strong>se regocija con cánticos de alegría</strong> sobre sus hijas (Sofonías 3:17).",
+          "Tenemos la bendita certeza de que <strong>nada puede separarnos del amor de Dios</strong> que es en Cristo Jesús Señor nuestro (Romanos 8:38-39)."
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Amadas para amar: Principios para vivir en armonía",
+        "apuntes": [
+          "El amor del Padre debe reflejarse en primer lugar en <strong>nuestro propio hogar y familia</strong>, dedicando tiempo, cuidado y atención a los nuestros.",
+          "Estamos llamadas a amar a la <strong>familia de la fe</strong>, procurando activamente la unidad y el apoyo mutuo.",
+          "Para preservar la paz debemos cultivar la <strong>tolerancia, la paciencia y el perdón</strong>, evitando la murmuración y pensando antes de hablar."
+        ]
+      }
+    ],
+    "fraseClave": "Fuiste de gran estima a los ojos del Padre, y con amor eterno te ha amado.",
+    "oracionFinal": "Padre Celestial, te damos gracias por tu amor incondicional y perfecto. Permítenos experimentar cada día tu protección, tu abrazo y tu cuidado. Llénanos de tu Espíritu Santo para reflejar tu amor, gracia y perdón en nuestros hogares, en la iglesia y con todas las personas que nos rodean. En el nombre de Jesús, Amén.",
+    "pdfUrl": "https://raw.githubusercontent.com/rogerpush2-cmd/cfn-bosquejos/main/bosquejos/2026-12-10_El_perfecto_amor_de_Dios.pdf",
+    "htmlUrl": "https://raw.githubusercontent.com/rogerpush2-cmd/cfn-bosquejos/main/bosquejos/2026-12-10_El_perfecto_amor_de_Dios.html",
+    "bosquejo": [
+      {
+        "punto": "1. Dios nos cuida, nos protege y nos da un valor incalculable",
+        "explicacion": "El Señor promete una protección constante y continua sobre sus hijas, regándolas y guardándolas de noche y de día para que nadie las dañe (Isaías 27:2-3). A los ojos del Creador somos de gran estima, valiosas y honorables; Él estuvo dispuesto a darlo todo por nuestro rescate (Isaías 43:3-4).",
+        "aplicacion": "Cuando cometemos errores no debemos alejarnos de Dios, sino correr hacia su presencia reconociendo su gracia y misericordia."
+      },
+      {
+        "punto": "2. Un amor eterno que se regocija con cánticos",
+        "explicacion": "El amor de Dios hacia nosotras no es temporal ni condicional; es un amor eterno que jamás se agota (Jeremías 31:3). El Señor no solo nos ama, sino que se deleita en nosotras y se regocija con cánticos de alegría sobre sus hijas (Sofonías 3:17).",
+        "aplicacion": "Tenemos la bendita certeza de que nada puede separarnos del amor de Dios que es en Cristo Jesús Señor nuestro (Romanos 8:38-39)."
+      },
+      {
+        "punto": "3. Amadas para amar: Principios para vivir en armonía",
+        "explicacion": "El amor del Padre debe reflejarse en primer lugar en nuestro propio hogar y familia, dedicando tiempo, cuidado y atención a los nuestros. Estamos llamadas a amar a la familia de la fe, procurando activamente la unidad y el apoyo mutuo.",
+        "aplicacion": "Para preservar la paz debemos cultivar la tolerancia, la paciencia y el perdón, evitando la murmuración y pensando antes de hablar."
+      }
+    ],
+    "conclusion": "Comprender la plenitud del amor del Padre nos libera del temor, la condena y la inseguridad. Al sabernos amadas con amor eterno, recibimos la capacidad de amar a nuestra familia, sostener a nuestras hermanas en Cristo y buscar la reconciliación y la paz en todo momento."
+  },
+  {
     "videoId": "aN0-qKSbGf4",
     "titulo": "A la mesa del Rey I Pr. Jonás Fernández I CFN COACALCO",
     "temaGeneral": "A la mesa del Rey: La misericordia que cancela el temor y la vergüenza",
